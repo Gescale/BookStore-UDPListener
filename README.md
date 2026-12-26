@@ -1,4 +1,3 @@
-```markdown
 # BookStore-UDPListener
 
 A lightweight **C++ / Qt** companion desktop application built with **CMake** that listens for **UDP broadcast messages** containing XML-formatted transaction snapshots from [BookShop](https://github.com/Gescale/BookShop) and displays them in real time.
